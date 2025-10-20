@@ -1,3 +1,5 @@
+![File Organizer Banner](https://raw.githubusercontent.com/julie-ai-projects/file-organizer-demo/main/banner.png)
+
 # File Organizer (Demo)
 
 A Python automation script that organizes files in a folder by file type.
