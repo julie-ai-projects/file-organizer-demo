@@ -24,3 +24,29 @@ Moved photo.jpg → organized/jpg/
 Moved notes.txt → organized/txt/
 ✅ All files organized!
 ```
+
+## 🏷️ Suggested Tags
+python, automation, file-system, portfolio, beginner-friendly, local-scripts, productivity
+
+---
+
+## 🚀 Perfect for:
+
+Practicing file handling and automation in Python
+
+Demonstrating local automation projects in your GitHub portfolio
+
+Keeping folders neat and organized automatically
+
+---
+
+## 🧩 Main Features:
+
+Scans the source/ folder for files
+
+Creates subfolders in organized/ by file extension
+
+Moves files automatically and prints logs
+
+No external dependencies
+
